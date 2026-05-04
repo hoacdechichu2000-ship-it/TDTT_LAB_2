@@ -81,12 +81,14 @@ Frontend sẽ mở tại: `http://localhost:8501`
 
 ## 📡 API Endpoints
 
-| Method | Endpoint   | Mô tả                        | Auth |
-|--------|------------|-------------------------------|------|
-| GET    | `/`        | Kiểm tra server đang chạy    | ❌   |
-| GET    | `/health`  | Health check                  | ❌   |
-| POST   | `/chat`    | Gửi tin nhắn và nhận phản hồi| ✅   |
-| GET    | `/history` | Xem lịch sử chat của user    | ✅   |
+| Method | Endpoint       | Mô tả                         | Auth |
+|--------|----------------|--------------------------------|------|
+| GET    | `/`            | Kiểm tra server đang chạy     | ❌   |
+| GET    | `/health`      | Health check                   | ❌   |
+| POST   | `/auth/login`  | Xác thực token, trả thông tin  | ✅   |
+| GET    | `/auth/me`     | Lấy thông tin user hiện tại    | ✅   |
+| POST   | `/chat`        | Gửi tin nhắn và nhận phản hồi | ✅   |
+| GET    | `/history`     | Xem lịch sử chat của user     | ✅   |
 
 ## 🎥 Video Demo
 
