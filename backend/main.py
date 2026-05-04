@@ -10,10 +10,7 @@ import os
 import json
 import base64
 
-try:
-    import tomllib
-except ImportError:
-    import tomli as tomllib
+import tomllib
 
 # Khởi tạo Firebase
 json_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "serviceAccountKey.json")
