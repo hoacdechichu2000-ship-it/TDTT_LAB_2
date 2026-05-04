@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+firebase-admin
+streamlit
+requests
+python-dotenv
+Authlib
+google-auth
