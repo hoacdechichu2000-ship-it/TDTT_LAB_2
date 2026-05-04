@@ -95,6 +95,23 @@ def read_root():
 def health_check():
     return {"status": "healthy"}
 
+@app.get("/auth/me") # Endpoint xác thực: trả về thông tin user hiện tại
+def auth_me(user: dict = Depends(get_current_user)):
+    return {
+        "email": user.get("email"),
+        "name": user.get("name"),
+        "picture": user.get("picture"),
+        "logged_in": True
+    }
+
+@app.post("/auth/login") # Endpoint xác thực: verify token và trả về thông tin
+def auth_login(user: dict = Depends(get_current_user)):
+    return {
+        "message": "Login successful",
+        "email": user.get("email"),
+        "name": user.get("name"),
+    }
+
 @app.post("/chat") # Feature chính
 def chat(data: ChatMessage, user: dict = Depends(get_current_user)):
     user_id = user.get("email")
