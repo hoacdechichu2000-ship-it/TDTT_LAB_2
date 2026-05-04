@@ -92,9 +92,10 @@ Frontend sẽ mở tại: `http://localhost:8501`
 
 ## 🎥 Video Demo
 
-[Link video demo](https://link-to-your-demo-video)
+[Link video demo](https://youtu.be/hIhKIB_x5kA)
 
 ## 👤 Thông tin sinh viên
 
 - **Họ tên:** Nguyễn Hữu Phát
 - **MSSV:** 24120116
+- **Lớp:** 24CTT5
